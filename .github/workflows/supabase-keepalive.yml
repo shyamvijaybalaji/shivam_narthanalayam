@@ -21,8 +21,14 @@ jobs:
         run: |
           ssh -i ~/.ssh/deploy_key -o StrictHostKeyChecking=no root@72.61.233.12 bash << 'ENDSSH'
             set -e
-            source /var/www/shivam_narthanalayam/.env
-            RESPONSE=$(curl -s -w "\n%{http_code}" \
+            # Read only the one key we need. Sourcing the whole .env breaks on
+            # unquoted values with spaces (e.g. PUBLIC_SITE_NAME=Shivam Narthanalayam).
+            SUPABASE_SERVICE_ROLE_KEY=$(grep -E '^SUPABASE_SERVICE_ROLE_KEY=' /var/www/shivam_narthanalayam/.env | head -1 | cut -d= -f2- | tr -d '"\r' | tr -d "'")
+            if [ -z "$SUPABASE_SERVICE_ROLE_KEY" ]; then
+              echo "❌ SUPABASE_SERVICE_ROLE_KEY is missing from /var/www/shivam_narthanalayam/.env"
+              exit 1
+            fi
+            RESPONSE=$(curl -s --max-time 30 -w "\n%{http_code}" \
               "https://xwezofnczncozhxjbijr.supabase.co/rest/v1/enquiries?select=id&limit=1" \
               -H "apikey: $SUPABASE_SERVICE_ROLE_KEY" \
               -H "Authorization: Bearer $SUPABASE_SERVICE_ROLE_KEY" \
