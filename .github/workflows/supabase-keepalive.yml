@@ -2,8 +2,8 @@ name: Supabase Keep-Alive
 
 on:
   schedule:
-    # Every 3 days at 06:00 UTC (11:30 AM IST) — prevents Supabase free-tier pause (7-day inactivity threshold)
-    - cron: '0 6 */3 * *'
+    # Daily at 06:00 UTC (11:30 AM IST) — Supabase wants a few requests a day to avoid the free-tier pause
+    - cron: '0 6 * * *'
   workflow_dispatch:
 
 jobs:
