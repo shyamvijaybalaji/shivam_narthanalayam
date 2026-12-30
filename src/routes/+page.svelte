@@ -20,7 +20,7 @@
     },
     {
       q: 'What are the class fees at Shivam Narthanalayam?',
-      a: 'Kids: ₹900/month offline, ₹1,000/month online. Adults: ₹1,000/month offline, ₹1,200/month online. One-on-one class: ₹2,000/month for kids and adults. Admission fee: ₹1,000 one-time. Trial/demo class is FREE for all formats. Two batches a week, online and offline: Tuesday & Thursday, and Saturday & Sunday. For more details, call +91-9600025105.'
+      a: 'Kids: ₹900/month offline, ₹1,000/month online. Adults: ₹1,000/month offline, ₹1,200/month online. One-on-one class: ₹2,000/month for kids and adults. Trial/demo class is FREE for all formats. Two batches a week, online and offline: Tuesday & Thursday, and Saturday & Sunday. For more details, call +91-9600025105.'
     },
     {
       q: 'How do I book a free demo class?',

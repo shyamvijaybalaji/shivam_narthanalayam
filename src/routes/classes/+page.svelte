@@ -80,7 +80,7 @@
         </div>
 
         <div class="border-t-2 border-accent-500 pt-6">
-          <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+          <div class="grid grid-cols-3 gap-4">
             <div class="text-center">
               <p class="text-sm text-secondary-600 mb-1">Kids (Monthly)</p>
               <p class="text-3xl font-bold text-primary-600">₹900</p>
@@ -88,11 +88,6 @@
             <div class="text-center">
               <p class="text-sm text-secondary-600 mb-1">Adults (Monthly)</p>
               <p class="text-3xl font-bold text-primary-600">₹1,000</p>
-            </div>
-            <div class="text-center">
-              <p class="text-sm text-secondary-600 mb-1">Admission Fee</p>
-              <p class="text-3xl font-bold text-secondary-600">₹1,000</p>
-              <p class="text-xs">(one-time)</p>
             </div>
             <div class="text-center">
               <p class="text-sm text-secondary-600 mb-1">Trial Class</p>

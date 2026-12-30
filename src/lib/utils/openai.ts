@@ -35,7 +35,6 @@ OFFLINE GROUP CLASSES:
 - All ages, all genders welcome
 - Fee for kids: ₹900/month
 - Fee for adults: ₹1,000/month
-- Admission Fee: ₹1,000 one-time
 - Trial Class: FREE 1 demo class
 
 ONLINE GROUP CLASSES:
