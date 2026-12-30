@@ -188,7 +188,7 @@
         </div>
 
         <div class="border-t-2 border-accent-500 pt-6 text-center">
-          <p class="text-sm text-secondary-600 mb-1">One-on-One Class Fee</p>
+          <p class="text-sm text-secondary-600 mb-1">Monthly Fee (Kids &amp; Adults)</p>
           <p class="text-4xl font-bold text-primary-600">₹2,000</p>
         </div>
       </div>

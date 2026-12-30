@@ -49,7 +49,7 @@ ONE-ON-ONE CLASSES:
 - Platform: Zoom
 - Schedule: Fully flexible — timing arranged individually with each student based on their timezone and availability
 - Frequency: 8 classes/month (typically 2x per week)
-- Fee: ₹2,000
+- Fee: ₹2,000/month (same for kids and adults)
 
 For more details, call +91-9600025105.
 
