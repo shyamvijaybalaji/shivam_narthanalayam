@@ -4,7 +4,7 @@
 
 <Seo
   title="Bharatanatyam Performance Gallery - Shivam Narthanalayam Chennai"
-  description="Browse photos and videos from Bharatanatyam performances, arangetrams and classes at Shivam Narthanalayam — Shruthi Sekar's dance academy in Pudur, Chennai."
+  description="Browse photos and videos from Bharatanatyam performances, arangetrams and classes at Shivam Narthanalayam — Shruthi Sekar's dance academy in West Balaji Nagar, Ambattur, Chennai."
 />
 
 <svelte:head>

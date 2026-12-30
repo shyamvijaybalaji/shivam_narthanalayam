@@ -18,7 +18,7 @@
     ]
   })}<\/script>`}
 
-  {@html `<script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Where is Shivam Narthanalayam located?","acceptedAnswer":{"@type":"Answer","text":"Shivam Narthanalayam is at Little Millennium Play School, Pudur, Ambattur, Chennai, Tamil Nadu 600053."}},{"@type":"Question","name":"How can I contact Shivam Narthanalayam?","acceptedAnswer":{"@type":"Answer","text":"Call or WhatsApp +91-9600025105 or email shivam@narthanalayam.in."}},{"@type":"Question","name":"What are the class timings?","acceptedAnswer":{"@type":"Answer","text":"Offline classes: Tuesday, Thursday, Saturday, Sunday 5:00 PM to 6:30 PM IST. Online one-to-one: flexible timings."}}]})}<\/script>`}
+  {@html `<script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Where is Shivam Narthanalayam located?","acceptedAnswer":{"@type":"Answer","text":"Shivam Narthanalayam holds its classes in West Balaji Nagar, Ambattur, Chennai, Tamil Nadu."}},{"@type":"Question","name":"How can I contact Shivam Narthanalayam?","acceptedAnswer":{"@type":"Answer","text":"Call or WhatsApp +91-9600025105 or email shivam@narthanalayam.in."}},{"@type":"Question","name":"What are the class timings?","acceptedAnswer":{"@type":"Answer","text":"Two batches a week, each held both offline and online: Tuesday & Thursday, and Saturday & Sunday, 5:00 PM to 6:30 PM IST. Online one-to-one: flexible timings."}}]})}<\/script>`}
 </svelte:head>
 
 <!-- Hero -->
@@ -85,8 +85,8 @@
               </div>
               <div>
                 <h3 class="font-bold mb-1 text-accent-400">Location</h3>
-                <p class="mb-2 text-gray-200">Little Millennium Play School<br/>Pudur, Chennai 600053</p>
-                <a href="https://maps.app.goo.gl/2Ed8vJet8DTRBzR67" target="_blank" rel="noopener noreferrer" class="text-accent-400 hover:text-accent-500 underline">
+                <p class="mb-2 text-gray-200">West Balaji Nagar<br/>Ambattur, Chennai</p>
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=West+Balaji+Nagar,+Ambattur,+Chennai" target="_blank" rel="noopener noreferrer" class="text-accent-400 hover:text-accent-500 underline">
                   View on Google Maps →
                 </a>
               </div>
@@ -97,11 +97,11 @@
           <div class="traditional-card p-6">
             <h3 class="font-bold mb-3 text-accent-400">Class Timings</h3>
             <div class="space-y-2 text-sm text-gray-200">
-              <p class="font-medium text-accent-300">Offline (Studio, Pudur)</p>
+              <p class="font-medium text-accent-300">Offline (Studio) &amp; Online (Zoom)</p>
               <p><strong>Batch 1:</strong> Tue & Thu, 5:00–6:30 PM IST</p>
               <p><strong>Batch 2:</strong> Sat & Sun, 5:00–6:30 PM IST</p>
-              <p class="font-medium text-accent-300 mt-2">Online (Zoom)</p>
-              <p>Flexible — arranged based on your timezone</p>
+              <p class="font-medium text-accent-300 mt-2">One-on-One (Zoom)</p>
+              <p>Flexible — arranged with you</p>
             </div>
           </div>
         </div>
@@ -128,7 +128,7 @@
       <div class="traditional-card p-6 text-center">
         <div class="text-3xl mb-3">💰</div>
         <h3 class="font-bold text-accent-400 mb-2">Best Value</h3>
-        <p class="text-sm text-gray-200">Offline group classes at just ₹800/month — the most affordable way to learn.</p>
+        <p class="text-sm text-gray-200">Offline group classes from just ₹900/month for kids — the most affordable way to learn.</p>
       </div>
     </div>
   </div>
@@ -138,10 +138,10 @@
 <section class="section-gradient-1 py-8">
   <div class="container-custom">
     <h2 class="text-xl font-bold text-center mb-4 text-accent-400">Find Our Studio</h2>
-    <p class="text-center text-gray-300 text-sm mb-6">Little Millennium Play School, Pudur, Ambattur, Chennai 600053</p>
+    <p class="text-center text-gray-300 text-sm mb-6">West Balaji Nagar, Ambattur, Chennai</p>
     <div class="rounded-2xl overflow-hidden glow-maroon">
       <iframe
-        src="https://maps.google.com/maps?q=Shivam+Narthanalayam,Pudur,Ambattur,Chennai,Tamil+Nadu&t=&z=16&ie=UTF8&iwloc=&output=embed"
+        src="https://maps.google.com/maps?q=West+Balaji+Nagar,Ambattur,Chennai,Tamil+Nadu&t=&z=16&ie=UTF8&iwloc=&output=embed"
         width="100%"
         height="400"
         style="border:0;"

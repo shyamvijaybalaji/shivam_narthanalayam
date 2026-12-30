@@ -37,6 +37,7 @@
   <div class="container-custom text-center">
     <h1 class="text-4xl sm:text-5xl font-bold mb-4 text-glow-gold">Our Classes</h1>
     <p class="text-xl text-cream-200">Choose the perfect class format for your learning journey</p>
+    <p class="text-lg text-cream-300 mt-2">Offline and online Bharatanatyam classes on weekdays and weekends</p>
   </div>
 </section>
 
@@ -49,8 +50,8 @@
 
         <div class="mb-6">
           <h3 class="text-lg font-semibold mb-2" style="color: #d1d5db;">📍 Location</h3>
-          <p class="mb-2">Little Millennium Play School, Pudur, Chennai 600053</p>
-          <a href="https://maps.app.goo.gl/2Ed8vJet8DTRBzR67" target="_blank" rel="noopener noreferrer" class="text-primary-600 hover:text-primary-700 underline">
+          <p class="mb-2">West Balaji Nagar, Ambattur, Chennai</p>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=West+Balaji+Nagar,+Ambattur,+Chennai" target="_blank" rel="noopener noreferrer" class="text-primary-600 hover:text-primary-700 underline">
             View on Google Maps →
           </a>
         </div>
@@ -66,6 +67,7 @@
               </div>
             {/each}
           </div>
+          <p class="text-sm mt-3" style="color: #d1d5db;">Two batches a week. Each batch runs both offline and online.</p>
         </div>
 
         <div class="mb-6">
@@ -78,10 +80,14 @@
         </div>
 
         <div class="border-t-2 border-accent-500 pt-6">
-          <div class="grid md:grid-cols-3 gap-4">
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
             <div class="text-center">
-              <p class="text-sm text-secondary-600 mb-1">Monthly Fee</p>
-              <p class="text-3xl font-bold text-primary-600">₹800</p>
+              <p class="text-sm text-secondary-600 mb-1">Kids (Monthly)</p>
+              <p class="text-3xl font-bold text-primary-600">₹900</p>
+            </div>
+            <div class="text-center">
+              <p class="text-sm text-secondary-600 mb-1">Adults (Monthly)</p>
+              <p class="text-3xl font-bold text-primary-600">₹1,000</p>
             </div>
             <div class="text-center">
               <p class="text-sm text-secondary-600 mb-1">Admission Fee</p>
@@ -117,8 +123,11 @@
         <div class="mb-6">
           <h4 class="text-lg font-semibold mb-2" style="color: #d1d5db;">📅 Class Timings</h4>
           <div class="bg-black p-4 rounded-lg">
-            <p class="font-bold text-accent-400 mb-1">Flexible — arranged with your group</p>
-            <p class="text-sm text-gray-300">Timing is coordinated based on students' timezones and availability. Suitable for India, Gulf, Europe, and beyond.</p>
+            {#each offlineBatches as batch}
+              <p class="font-bold text-accent-400">{batch.name}: {batch.days}</p>
+              <p class="text-sm text-gray-300 mb-2">{batch.time}</p>
+            {/each}
+            <p class="text-sm text-gray-300">Same two batches as the studio, joined live from home.</p>
           </div>
         </div>
 
@@ -126,16 +135,20 @@
           <h4 class="text-lg font-semibold mb-2" style="color: #d1d5db;">✨ Benefits</h4>
           <ul class="list-disc pl-6 space-y-1 text-sm">
             <li>Learn from anywhere in the world</li>
-            <li>Timing suited to your timezone</li>
+            <li>Same weekday and weekend batches as the studio</li>
             <li>Interactive group learning</li>
           </ul>
         </div>
 
         <div class="border-t-2 border-accent-500 pt-6">
-          <div class="grid grid-cols-2 gap-4">
+          <div class="grid grid-cols-3 gap-4">
             <div class="text-center">
-              <p class="text-sm text-secondary-600 mb-1">Monthly Fee</p>
+              <p class="text-sm text-secondary-600 mb-1">Kids (Monthly)</p>
               <p class="text-3xl font-bold text-primary-600">₹1,000</p>
+            </div>
+            <div class="text-center">
+              <p class="text-sm text-secondary-600 mb-1">Adults (Monthly)</p>
+              <p class="text-3xl font-bold text-primary-600">₹1,200</p>
             </div>
             <div class="text-center">
               <p class="text-sm text-secondary-600 mb-1">Trial Class</p>
@@ -175,12 +188,15 @@
         </div>
 
         <div class="border-t-2 border-accent-500 pt-6 text-center">
-          <p class="text-sm text-secondary-600 mb-1">Monthly Fee</p>
-          <p class="text-4xl font-bold text-primary-600">₹1,000</p>
-          <p class="text-sm text-secondary-700 mt-2">(for 8 classes/month)</p>
+          <p class="text-sm text-secondary-600 mb-1">One-on-One Class Fee</p>
+          <p class="text-4xl font-bold text-primary-600">₹2,000</p>
         </div>
       </div>
     </div>
+
+    <p class="text-center mt-8" style="color: #d1d5db;">
+      For more details, give us a call on <a href="tel:+919600025105" class="text-accent-400 hover:text-accent-500 font-semibold">+91-9600025105</a>
+    </p>
   </div>
 </section>
 

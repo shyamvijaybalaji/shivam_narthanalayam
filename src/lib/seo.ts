@@ -41,7 +41,7 @@ export const organizationSchema = {
 	founder: { '@type': 'Person', name: 'Shruthi Sekar' },
 	address: {
 		'@type': 'PostalAddress',
-		streetAddress: 'Pudur',
+		streetAddress: 'West Balaji Nagar, Ambattur',
 		addressLocality: 'Chennai',
 		addressRegion: 'Tamil Nadu',
 		postalCode: '600053',
@@ -92,7 +92,7 @@ export const courseSchema = {
 			'@type': 'CourseInstance',
 			name: 'Offline Classes (Chennai)',
 			courseMode: 'onsite',
-			location: { '@type': 'Place', name: 'Pudur, Chennai' }
+			location: { '@type': 'Place', name: 'West Balaji Nagar, Ambattur, Chennai' }
 		},
 		{
 			'@type': 'CourseInstance',

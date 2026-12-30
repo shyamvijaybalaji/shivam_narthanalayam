@@ -20,7 +20,7 @@
     },
     {
       q: 'What are the class fees at Shivam Narthanalayam?',
-      a: 'Offline group classes: ₹800/month. Online group classes: ₹800/month. Online one-to-one: ₹1,000/month (8 classes). Admission fee: ₹1,000 one-time. Trial/demo class is FREE for all formats.'
+      a: 'Kids: ₹900/month offline, ₹1,000/month online. Adults: ₹1,000/month offline, ₹1,200/month online. One-on-one class: ₹2,000. Admission fee: ₹1,000 one-time. Trial/demo class is FREE for all formats. Two batches a week, online and offline: Tuesday & Thursday, and Saturday & Sunday. For more details, call +91-9600025105.'
     },
     {
       q: 'How do I book a free demo class?',
@@ -32,7 +32,7 @@
     { icon: '🏆', title: 'Award-Winning Teacher', desc: 'Abhinaya Rani Award 2006' },
     { icon: '📚', title: '15+ Years Experience', desc: 'Training & Teaching Combined' },
     { icon: '👥', title: 'All Ages Welcome', desc: 'Beginner to Advanced Levels' },
-    { icon: '📍', title: 'Studio in Chennai', desc: 'Offline classes in Pudur, Ambattur' }
+    { icon: '📍', title: 'Studio in Chennai', desc: 'Offline classes in West Balaji Nagar, Ambattur' }
   ];
 
   const testimonials = [
@@ -48,7 +48,7 @@
 />
 
 <svelte:head>
-  <meta name="keywords" content="Bharatanatyam, dance classes Chennai, Kalakshetra style, Pandanallur Bani, classical dance, Guru-Shishya Parampara, Pudur Chennai" />
+  <meta name="keywords" content="Bharatanatyam, dance classes Chennai, Kalakshetra style, Pandanallur Bani, classical dance, Guru-Shishya Parampara, Ambattur Chennai, West Balaji Nagar" />
   {@html `<script type="application/ld+json">${JSON.stringify({
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -245,33 +245,50 @@
           </div>
         </div>
 
-        <!-- 1-on-1 -->
+        <!-- Group Offline -->
         <div class="traditional-card p-6">
           <div class="flex items-center justify-between">
             <div>
-              <p class="text-lg font-bold text-white">1-on-1 Online</p>
-              <p class="text-sm text-cream-300">8 classes per month</p>
+              <p class="text-lg font-bold text-white">Group Offline</p>
+              <p class="text-sm text-cream-300">Tue &amp; Thu or Sat &amp; Sun</p>
             </div>
             <div class="text-right">
-              <p class="text-3xl font-bold text-accent-400">₹1,500</p>
+              <p class="text-sm text-cream-300">Kids <span class="text-2xl font-bold text-accent-400">₹900</span></p>
+              <p class="text-sm text-cream-300">Adults <span class="text-2xl font-bold text-accent-400">₹1,000</span></p>
               <p class="text-xs text-cream-300">/ month</p>
             </div>
           </div>
         </div>
 
-        <!-- Group -->
+        <!-- Group Online -->
         <div class="traditional-card p-6">
           <div class="flex items-center justify-between">
             <div>
               <p class="text-lg font-bold text-white">Group Online</p>
-              <p class="text-sm text-cream-300">4 classes per month</p>
+              <p class="text-sm text-cream-300">Tue &amp; Thu or Sat &amp; Sun</p>
             </div>
             <div class="text-right">
-              <p class="text-3xl font-bold text-accent-400">₹1,000</p>
+              <p class="text-sm text-cream-300">Kids <span class="text-2xl font-bold text-accent-400">₹1,000</span></p>
+              <p class="text-sm text-cream-300">Adults <span class="text-2xl font-bold text-accent-400">₹1,200</span></p>
               <p class="text-xs text-cream-300">/ month</p>
             </div>
           </div>
         </div>
+
+        <!-- 1-on-1 -->
+        <div class="traditional-card p-6">
+          <div class="flex items-center justify-between">
+            <div>
+              <p class="text-lg font-bold text-white">One-on-One Class</p>
+              <p class="text-sm text-cream-300">Personal attention</p>
+            </div>
+            <div class="text-right">
+              <p class="text-3xl font-bold text-accent-400">₹2,000</p>
+            </div>
+          </div>
+        </div>
+
+        <p class="text-sm text-cream-300 text-center">For more details, call <a href="tel:+919600025105" class="text-accent-400 hover:text-accent-500 font-semibold">+91-9600025105</a></p>
 
         <a href="/contact" class="block w-full text-center px-8 py-4 bg-accent-500 hover:bg-accent-600 text-primary-900 font-bold rounded-lg transition-all text-lg mt-4 glow-gold shimmer-effect" style="box-shadow: 0 8px 25px rgba(255, 215, 0, 0.4);">
           Start Your FREE Online Trial Class

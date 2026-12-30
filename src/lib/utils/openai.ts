@@ -24,29 +24,34 @@ ACADEMY INFORMATION:
 - Training under: Prakash Krishna (Cuddalore), Ratheesh Krishna (Chennai), Sophia Ratheesh (Chennai)
 - Teaching Tradition: Guru-Shishya Parampara
 
-OFFLINE GROUP CLASSES:
-- Location: Little Millennium Play School, Pudur, Chennai 600053
-- Google Maps: https://maps.app.goo.gl/2Ed8vJet8DTRBzR67
+BATCHES (weekdays and weekends, each batch held both offline and online):
 - Batch 1: Tuesday & Thursday 5:00-6:30 PM IST
 - Batch 2: Saturday & Sunday 5:00-6:30 PM IST
+
+OFFLINE GROUP CLASSES:
+- Location: West Balaji Nagar, Ambattur, Chennai
+- Google Maps: https://www.google.com/maps/search/?api=1&query=West+Balaji+Nagar,+Ambattur,+Chennai
 - Levels: Beginner, Intermediate, Advanced
 - All ages, all genders welcome
-- Fee: ₹800/month
+- Fee for kids: ₹900/month
+- Fee for adults: ₹1,000/month
 - Admission Fee: ₹1,000 one-time
 - Trial Class: FREE 1 demo class
 
-ONLINE ONE-TO-ONE CLASSES:
+ONLINE GROUP CLASSES:
+- Platform: Zoom
+- Schedule: same two batches as offline (Tue & Thu, or Sat & Sun, 5:00-6:30 PM IST)
+- Fee for kids: ₹1,000/month
+- Fee for adults: ₹1,200/month
+- Trial Class: FREE 1 demo class
+
+ONE-ON-ONE CLASSES:
 - Platform: Zoom
 - Schedule: Fully flexible — timing arranged individually with each student based on their timezone and availability
 - Frequency: 8 classes/month (typically 2x per week)
-- Fee: ₹1,000/month
+- Fee: ₹2,000
 
-ONLINE GROUP CLASSES:
-- Platform: Zoom
-- Schedule: Fully flexible — timing coordinated with the group based on students' timezones (India, Gulf, Europe, etc.)
-- Frequency: 4 classes/month
-- Fee: ₹1,000/month
-- Trial Class: FREE 1 demo class
+For more details, call +91-9600025105.
 
 ENROLLMENT PROCESS:
 1. Student visits academy for free demo class

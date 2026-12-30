@@ -1,6 +1,6 @@
 # Shivam Narthanalayam
 
-> Bharatanatyam dance academy in Chennai, India, founded by Shruthi Sekar. Teaches the authentic Pandanallur Bani (Kalakshetra style) tradition. Offers offline group classes in Pudur, Chennai and online one-to-one classes worldwide.
+> Bharatanatyam dance academy in Chennai, India, founded by Shruthi Sekar. Teaches the authentic Pandanallur Bani (Kalakshetra style) tradition. Offers offline and online group classes on weekdays and weekends, held in West Balaji Nagar, Ambattur, Chennai, plus online one-to-one classes worldwide.
 
 ## About
 
@@ -15,14 +15,23 @@ Shivam Narthanalayam is a classical Indian dance academy specializing in Bharata
 
 ## Classes
 
-### Offline (In-Person)
-- **Location:** Little Millennium Play School, Pudur, Chennai 600053
+### Batches (each held both offline and online)
 - **Batch 1:** Tuesday & Thursday, 5:00 PM – 6:30 PM IST
 - **Batch 2:** Saturday & Sunday, 5:00 PM – 6:30 PM IST
+
+### Offline (In-Person)
+- **Location:** West Balaji Nagar, Ambattur, Chennai
+- **Fees:** Kids ₹900/month, Adults ₹1,000/month
+- **Trial class:** FREE
+
+### Online (Group)
+- **Platform:** Zoom, same two batches as offline
+- **Fees:** Kids ₹1,000/month, Adults ₹1,200/month
 - **Trial class:** FREE
 
 ### Online (One-to-One)
 - **Platform:** Zoom, flexible timing
+- **Fee:** ₹2,000
 - **Suitable for:** Students worldwide — India, Finland, Philippines, Singapore, UAE, USA, UK, and more
 - **Trial class:** FREE (30 minutes)
 
@@ -30,7 +39,7 @@ Shivam Narthanalayam is a classical Indian dance academy specializing in Bharata
 All ages, all genders. Beginner, intermediate, and advanced levels welcome.
 
 ## Contact
-- **Phone / WhatsApp:** +91-9600025105
+- **Phone / WhatsApp:** +91-9600025105 (call for more details)
 - **Email:** shivam@narthanalayam.in
 - **Website:** https://www.shivamnarthanalayam.com
 - **Enquiry form:** https://www.shivamnarthanalayam.com/contact
